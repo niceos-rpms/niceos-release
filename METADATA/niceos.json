@@ -1,0 +1,135 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:niceos-release:niceos-release:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Provides": [
+      "system-release",
+      "system-release(5.2)",
+      "system-release(releasever) = 5.2"
+    ],
+    "Requires": [
+      "bash"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/niceos-release@5.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2519fe716bf32dbb9279864abbf90eeec0c2528b46d478544547ef9733ce9c09",
+  "metadata_format": 2,
+  "package_dir": "niceos-release",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/niceos-release.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "niceos-release-5.2.tar.gz",
+        "gost12": "5bc030305241608cb9d4f135d82cbc91fc897e9b129e82c06353e05ffc928276",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "niceos-release-5.2.tar.gz",
+        "remote_url": null,
+        "sha256": "23ebd3be331ccfabf9aec5e7ff82bc9b23a16822fbf9dd0cfd7717e1bcbf0bdb",
+        "size": 181,
+        "token": "niceos-release-5.2.tar.gz",
+        "wanted": "niceos-release-5.2.tar.gz"
+      },
+      {
+        "dst_name": "lsb_release",
+        "gost12": "892650d1c42d37c9dba5a429fae96b8d5c0ccae8a0631c5dfd7b99555a37e751",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "lsb_release",
+        "remote_url": null,
+        "sha256": "73e9c0915d5c4d5e32c815096b8ee7467393ebc13189e4eb4e0433118bf48fcd",
+        "size": 6413,
+        "token": "lsb_release",
+        "wanted": "lsb_release"
+      },
+      {
+        "dst_name": "EULA_RU",
+        "gost12": "df926b77e066f24ff45546abbaaead111824c6234d68a352598ab2ce2baa65b3",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "EULA_RU",
+        "remote_url": null,
+        "sha256": "9a438d371a5ff3eb1b3019b77d0f102f72f21e7cd95fff400f5d73f08ce3cb35",
+        "size": 17032,
+        "token": "EULA_RU",
+        "wanted": "EULA_RU"
+      },
+      {
+        "dst_name": "niceos-detect-firmware.sh",
+        "gost12": "94f9ab09c5a0d037f6a26bea691bda4a04322b06c6c8db83fe48f34a9d842f3a",
+        "index": 3,
+        "kind": "Source",
+        "pool_path": "niceos-detect-firmware.sh",
+        "remote_url": null,
+        "sha256": "ae8e0d701a096613b4798b801472f6003117a71183b24e1b092a895692248dcf",
+        "size": 17070,
+        "token": "niceos-detect-firmware.sh",
+        "wanted": "niceos-detect-firmware.sh"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 4,
+    "total": 4
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5.2-1",
+    "gost12": "12bf71526d8421089df699a5c77113adb9559346f97c3d7fdf511117c019e898",
+    "license": "ООО \"НАЙС СОФТ ГРУПП\"",
+    "name_tag": "niceos-release",
+    "preprocessed_sha256": "4c06423bed59a879cce6028d70899d853e78e9ea54364976960fcb9e369c68aa",
+    "release": "1",
+    "sha256": "07f96e19f094c9cf07e45d7b2ff7a8b1eb45f348d335a10013b1039307de2f4e",
+    "summary": "Contains files identifying the system as NiceOS",
+    "url": "https://niceos.ru/",
+    "version": "5.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "niceos.ru"
+    ]
+  }
+}

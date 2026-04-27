@@ -1,0 +1,202 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://niceos.ru/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ООО \"НАЙС СОФТ ГРУПП\""
+          }
+        }
+      ],
+      "name": "niceos-release",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "niceos-release"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "07f96e19f094c9cf07e45d7b2ff7a8b1eb45f348d335a10013b1039307de2f4e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2519fe716bf32dbb9279864abbf90eeec0c2528b46d478544547ef9733ce9c09"
+        }
+      ],
+      "purl": "pkg:rpm/niceos-release@5.2-1",
+      "type": "library",
+      "version": "5.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "23ebd3be331ccfabf9aec5e7ff82bc9b23a16822fbf9dd0cfd7717e1bcbf0bdb"
+        }
+      ],
+      "name": "niceos-release-5.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "niceos-release-5.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "niceos-release-5.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "73e9c0915d5c4d5e32c815096b8ee7467393ebc13189e4eb4e0433118bf48fcd"
+        }
+      ],
+      "name": "lsb_release",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "lsb_release"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lsb_release"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9a438d371a5ff3eb1b3019b77d0f102f72f21e7cd95fff400f5d73f08ce3cb35"
+        }
+      ],
+      "name": "EULA_RU",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "EULA_RU"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "EULA_RU"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ae8e0d701a096613b4798b801472f6003117a71183b24e1b092a895692248dcf"
+        }
+      ],
+      "name": "niceos-detect-firmware.sh",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "niceos-detect-firmware.sh"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "niceos-detect-firmware.sh"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://niceos.ru/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ООО \"НАЙС СОФТ ГРУПП\""
+          }
+        }
+      ],
+      "name": "niceos-release",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "niceos-release"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "07f96e19f094c9cf07e45d7b2ff7a8b1eb45f348d335a10013b1039307de2f4e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2519fe716bf32dbb9279864abbf90eeec0c2528b46d478544547ef9733ce9c09"
+        }
+      ],
+      "purl": "pkg:rpm/niceos-release@5.2-1",
+      "type": "library",
+      "version": "5.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

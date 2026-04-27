@@ -1,0 +1,66 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "niceos-release",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "5.2-1",
+        "old": "5.2-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "niceos-release",
+        "old": "niceos-release"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "5.2",
+        "old": "5.2"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 4,
+      "old_total": 4,
+      "removed": [],
+      "unchanged": [
+        "EULA_RU",
+        "lsb_release",
+        "niceos-detect-firmware.sh",
+        "niceos-release-5.2.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "07f96e19f094c9cf07e45d7b2ff7a8b1eb45f348d335a10013b1039307de2f4e",
+      "exists_in_core": true,
+      "new_sha256": "07f96e19f094c9cf07e45d7b2ff7a8b1eb45f348d335a10013b1039307de2f4e",
+      "old_lock_sha256": "07f96e19f094c9cf07e45d7b2ff7a8b1eb45f348d335a10013b1039307de2f4e"
+    },
+    "spec_file": "niceos-release.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "niceos-release",
+  "run_id": "20260427T175349Z"
+}
